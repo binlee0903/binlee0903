@@ -1,19 +1,12 @@
-# Hi, I'm Gyeongbin Lee! (☕💻)
+# Gyeongbin Lee ☕
 
-I'm a undergraduate student in the Dept. of Computer Science and Engineering @ Seoul National University of Science and Technology.
+Researcher at AhnLab, writing Windows kernel drivers that ship in our endpoint security products: DLP and device control. Mostly WDM, sometimes WDF.
 
- [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gyeoungbin-lee-90baba250/) [![Blog](https://img.shields.io/badge/DEV-%23000000.svg?&style=for-the-badge&logo=dev.to&logoColor=white)](https://www.binlee-blog.com)
+Outside of work: kernel internals, drivers on any OS, and anything at the intersection of hardware and software. Lately, that means Arm (Cortex-M, AArch32/AArch64), Windows on Arm, secure boot, and firmware like TF-A.
 
-- Interests
-    - 🌏 Network programming (socket programming)
-    - ⚡ System programming (OS, x86, ARM)
-    - 👾 Computer Graphics (DirectX, WebGL, WebGPU)
+- Working on: my own RTOS for STM32 (Cortex-M4), and a UEFI boot loader for Ubuntu on a Snapdragon X Surface Laptop 7
+- Built before: a toy x86_64 OS that boots from the MBR into long mode and echoes keyboard input to the screen, and [the HTTPS server behind my blog](https://github.com/binlee0903/rapid-winsock-server), written directly on Winsock2 (TLS via OpenSSL), no NGINX
 
-- Contact
-	- egb3543@gmail.com
+[Blog](https://www.binlee-blog.com) · [LinkedIn](https://www.linkedin.com/in/gyeoungbin-lee-90baba250/) · egb3543@gmail.com
 
-## :wrench: Technologies
-
-![C++](https://img.icons8.com/?size=30&id=40669&format=png&color=000000)![Socket](https://img.icons8.com/?size=30&id=13569&format=png&color=000000)![X86 ASM](https://img.icons8.com/?size=30&id=gVK745a4Vaur&format=png&color=000000)![ARM](https://img.icons8.com/?size=30&id=tD8gGypEfqaX&format=png&color=000000)![NodeJS](https://img.icons8.com/color/30/nodejs.png)![NPM](https://img.icons8.com/color/30/npm.png)![JavaScript](https://img.icons8.com/color/30/javascript.png)![Java](https://img.icons8.com/?size=30&id=Pd2x9GWu9ovX&format=png&color=000000)![Github](https://img.icons8.com/material-outlined/30/github.png)![Git](https://img.icons8.com/color/30/git.png)![Windows](https://img.icons8.com/color/30/windows-10.png)![Ubuntu](https://img.icons8.com/color/30/ubuntu--v1.png)![Linux](https://img.icons8.com/color/30/linux.png)![Console](https://img.icons8.com/color/30/console.png)
-
-Credits: [binlee0903](https://github.com/binlee0903)
+Opinions are my own.
